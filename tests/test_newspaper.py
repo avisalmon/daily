@@ -3173,3 +3173,323 @@ def test_every_lead_cross_reference_in_every_edition_resolves():
     assert seen, "no edition carries a lead cross-reference; this walk checks nothing"
 
 
+def test_taub_lead_matches_the_numbers_it_derives():
+    """BKM 13. The 2026-12-18 lead quotes the Taub Center's tables, and several
+    of its numbers are the paper's own arithmetic on them: the 42 percent wage
+    gap, the range of the ten difference-to-error ratios and the one it singles
+    out, and the chain from cost savings to output. The tables are typed in
+    here once, from the study, and every derived number is recomputed from
+    them. The background document prints the same numbers, so it is walked
+    too."""
+    ed = json.loads(
+        (ROOT / "data" / "editions" / "2026-12-18.json").read_text(encoding="utf-8"))
+    doc = json.loads(
+        (ROOT / "data" / "research" / "2026-12-18.doc.json").read_text(encoding="utf-8"))
+    lead = ed["lead"]
+    fig = lead["figure"]
+    body = lead["body"]
+    text = " ".join([lead["standfirst"], *body, fig["note"]])
+    doc_text = json.dumps(doc, ensure_ascii=False)
+
+    def both(*needles):
+        for needle in needles:
+            assert needle in text, f"the lead lost {needle!r}"
+            assert needle in doc_text, f"the background document lost {needle!r}"
+
+    # Table A1: respondents aged 25 to 65, the employed, and the split.
+    sample, employed, exposed, others = 4592, 2946, 931, 2015
+    assert exposed + others == employed < sample
+    assert abs(exposed / employed * 100 - 30) < 2, "the study's 'about 30 percent'"
+    assert "כ-30 אחוז מהמועסקים" in lead["standfirst"]
+    both("4,592 משיבים", "2,946 מועסקים", "931 במקצועות החשופים", "2,015 בשאר המקצועות")
+
+    # Table 1: coefficient, standard error and R squared, per skill. The study
+    # reports each coefficient as a percentage increase in wages.
+    table1 = [(0.29, 0.060, 0.10), (0.29, 0.061, 0.09),
+              (0.26, 0.062, 0.08), (0.31, 0.064, 0.10)]
+    assert [b["value"] for b in fig["bars"]] == [round(c * 100) for c, _, _ in table1]
+    assert fig["max"] >= max(b["value"] for b in fig["bars"]) and fig["unit"] == "%"
+    assert "ב-29 אחוז באוריינות קריאה" in body[fig["after"]], (
+        "the wage chart no longer sits under the paragraph that prints its numbers")
+    assert "ב-29 באוריינות מתמטית, ב-26 בפתרון בעיות וב-31" in body[fig["after"]]
+    for c, se, _ in table1:
+        assert 1 - math.erf(c / se / math.sqrt(2)) < 0.01, \
+            "the figure note calls every coefficient significant at 1 percent"
+    r2 = [r for _, _, r in table1]
+    assert (min(r2), max(r2)) == (0.08, 0.10)
+    assert "8 עד 10 אחוז" in fig["note"] and "כעשירית" in body[fig["after"]]
+
+    # One standard deviation in literacy, the example the lead uses to show
+    # what a standard deviation is.
+    mean_lit, sd_lit = 244, 58
+    assert mean_lit + sd_lit == 302
+    assert "58 נקודות" in body[5] and "302" in body[5] and "244" in body[5]
+    assert "58 נקודות: מ-244" in fig["note"] and "ל-302" in fig["note"]
+    both("244 באוריינות קריאה", "302")
+
+    # Table 2: exposed against other occupations, under 50,000 shekels a month.
+    wage_exposed, wage_other = 13_600, 9_600
+    assert round((wage_exposed / wage_other - 1) * 100) == 42
+    both("13,600", "9,600", "בכ-42 אחוז")
+    # Table A1 puts the 32 high earners back, 16 in each group. The two tables
+    # can only both be right if the 16 left out of each group average over
+    # 50,000 a month, which is what put them in Table A1 alone.
+    full_exposed, full_other, n_high = 19_600, 12_800, 32
+    half = n_high // 2
+    assert half * 2 == n_high
+    for n, full, capped in ((exposed, full_exposed, wage_exposed),
+                            (others, full_other, wage_other)):
+        assert (n * full - (n - half) * capped) / half > 50_000
+    both("19,600", "12,800", "32 עובדים שהרוויחו יותר מ-50 אלף")
+
+    # Table 3: the difference in wage elasticity, with its standard error, by
+    # method and skill measure.
+    mle = [(0.43, 0.29), (0.15, 0.30), (0.47, 0.34), (0.37, 0.28), (0.38, 0.28)]
+    iv = [(0.80, 0.57), (1.27, 0.77), (1.17, 0.75), (0.90, 0.58), (0.87, 0.57)]
+    assert all(d > 0 for d, _ in mle + iv), "the lead says every difference is positive"
+    for rows, needle in ((mle, "0.15 עד 0.47, עם שגיאות תקן של 0.28 עד 0.34"),
+                         (iv, "0.80 עד 1.27, עם שגיאות תקן של 0.57 עד 0.77")):
+        ds, ses = [d for d, _ in rows], [se for _, se in rows]
+        assert needle == (f"{min(ds):.2f} עד {max(ds):.2f}, עם שגיאות תקן של "
+                          f"{min(ses):.2f} עד {max(ses):.2f}")
+        both(needle)
+    ratios = [d / se for d, se in mle + iv]
+    critical = 1.96
+    assert round(math.erf(critical / math.sqrt(2)), 3) == 0.95
+    assert max(ratios) < critical, \
+        "a ratio past 1.96 would be significant, and the lead says none is"
+    assert round(min(ratios), 2) == 0.5 and round(max(ratios), 2) == 1.65
+    assert round(0.43 / 0.29, 2) == 1.48
+    both("פי 1.96", "בין 0.5 ל-1.65", "0.43 עם שגיאת תקן של 0.29 הוא פי 1.48")
+
+    # Cost savings of 20 to 48 percent on a labour bill that is about 17
+    # percent of value added, and the extra output those savings buy.
+    labour = 0.17
+    low, high = 0.20 * labour, 0.48 * labour
+    assert round(low * 100) == 3 and round(high * 100) == 8
+    assert round((1 / (1 - low) - 1) * 100, 1) == 3.5
+    assert round((1 / (1 - high) - 1) * 100) == 9
+    both("כ-17 אחוז", "3 עד 8 אחוז", "כ-3.5 עד 9 אחוז", "5 עד 9 אחוז")
+    assert "20 עד 48 אחוז" in text
+
+
+def test_edition_23_brief_matches_the_ratio_it_derives():
+    """BKM 13. The Innovation Authority gave the share of Israeli founders who
+    set up their company abroad, year by year. The 2026-12-18 brief calls the
+    rise from 2022 to 2024 a factor of 1.58, a ratio the authority never
+    printed."""
+    ed = json.loads(
+        (ROOT / "data" / "editions" / "2026-12-18.json").read_text(encoding="utf-8"))
+    stories = {s["url"]: s for sec in ed["grid"] for s in sec["stories"]}
+    brief = stories["https://innovationisrael.org.il/press_release/"
+                    "relocation-of-entrepreneurs-and-company-activities-abroad-report/"]
+    y2022, y2023, y2024 = 17.5, 22, 27.7
+    assert y2022 < y2023 < y2024
+    assert round(y2024 / y2022, 2) == 1.58
+    for needle in ("17.5 אחוז ב-2022", "22 אחוז ב-2023", "27.7 אחוז ב-2024",
+                   "פי 1.58 בשנתיים"):
+        assert needle in brief["summary"], f"the brief lost {needle!r}"
+    assert "27.7 אחוז" in brief["headline"]
+
+
+def test_standard_deviation_topic_matches_the_numbers_it_derives():
+    """BKM 13. The standard deviation page computes almost everything it
+    prints: two invented classes worked through in four steps, the share of a
+    normal distribution within one, two and three standard deviations, and
+    z-scores and a significance ratio taken from the Taub study in the lead.
+    A reader meets these numbers only here. They get recomputed, and so do the
+    dots and bands of the diagram, which have to sit where the scores are."""
+    topic = json.loads(
+        (ROOT / "data" / "topics" / "standard-deviation.json").read_text(encoding="utf-8"))
+    ed = json.loads(
+        (ROOT / "data" / "editions" / "2026-12-18.json").read_text(encoding="utf-8"))
+    text = json.dumps(topic, ensure_ascii=False)
+    secs = topic["sections"]
+    src = (ROOT / "templates" / "topic.html.j2").read_text(encoding="utf-8")
+    two = re.search(r"'sd-two-groups' %\}.*?</svg>", src, re.S).group(0)
+
+    def mean(xs):
+        return sum(xs) / len(xs)
+
+    def sd(xs, ddof=0):
+        m = mean(xs)
+        return math.sqrt(sum((v - m) ** 2 for v in xs) / (len(xs) - ddof))
+
+    def inside(k):
+        """Percent of a normal distribution within k standard deviations."""
+        return math.erf(k / math.sqrt(2)) * 100
+
+    # The two classes, worked through in four steps.
+    a, b = [4, 5, 5, 5, 5, 5, 5, 6], [2, 4, 4, 4, 5, 5, 7, 9]
+    assert sum(a) == sum(b) == 40 and mean(a) == mean(b) == 5
+    assert sum((v - 5) ** 2 for v in a) == 2 and sd(a) == 0.5
+    assert sum((v - 5) ** 2 for v in b) == 32 and sd(b) == 2
+    assert round(sd(b, ddof=1), 2) == 2.14
+    assert sum(5 - v for v in b if v < 5) == sum(v - 5 for v in b if v > 5) == 6
+    assert mean([abs(v - 5) for v in b]) == 1.5 < sd(b)
+    assert sd([2, 2, 8, 8]) == mean([abs(v - 5) for v in [2, 2, 8, 8]]) == 3
+    for needle in ("4, 5, 5, 5, 5, 5, 5 ו-6", "2, 4, 4, 4, 5, 5, 7 ו-9",
+                   "סכום הציונים הוא 40", "הסכום שלהם 32", "השורש של 4 הוא 2",
+                   "2 חלקי 8, כלומר 0.25, וסטיית התקן 0.5",
+                   "32 חלקי 7, וסטיית התקן יוצאת 2.14", "12 חלקי 8, כלומר 1.5",
+                   "בערכים 2, 2, 8 ו-8, למשל, שתיהן 3", "√(32 / 8) = √4 = 2"):
+        assert needle in text, f"the page lost {needle!r}"
+
+    rows = secs[1]["table"]["rows"]
+    assert [int(r[0]) for r in rows[:-1]] == b
+    for score, gap, square in rows[:-1]:
+        d = int(score) - 5
+        assert int(square) == d * d
+        assert gap == ("0" if d == 0 else f"{abs(d)} {'מעל' if d > 0 else 'מתחת'}")
+    assert rows[-1][1:] == ["6 מתחת, 6 מעל", str(sum((v - 5) ** 2 for v in b))]
+
+    # The diagram: x = 470 - 42 * score, dots stacked 11 px apart starting
+    # 8 px above each axis, and a band one standard deviation either side of 5.
+    def x(v):
+        return 470 - 42 * v
+
+    caption = secs[0]["diagram"]["caption"]
+    row_a, row_b = two.split('<text x="500" y="180"')
+    for row, scores, axis, name in ((row_a, a, 136, "כיתה א'"), (row_b, b, 250, "כיתה ב'")):
+        s = sd(scores)
+        assert f"{name}, סטיית תקן {s:g}" in row
+        assert f"מ-{5 - s:g} עד {5 + s:g}" in caption
+        expected = []
+        for v in sorted(set(scores)):
+            expected += [(x(v), axis - 8 - 11 * i) for i in range(scores.count(v))]
+        dots = [(int(cx), int(cy))
+                for cx, cy in re.findall(r'<circle cx="(\d+)" cy="(\d+)"', row)]
+        assert sorted(dots) == sorted(expected), f"{name}: a dot is not where its score is"
+        bx, bw = (float(v) for v in re.search(
+            r'<rect x="([\d.]+)" y="\d+" width="([\d.]+)"', row).groups())
+        assert (bx, bw) == (x(5 + s), x(5 - s) - x(5 + s)), \
+            f"{name}: the band is not one standard deviation either side"
+        assert re.search(rf'<line x1="{x(5)}" y1="\d+" x2="{x(5)}" y2="\d+" class="sd-mean"/>', row)
+        assert f'<line x1="40" y1="{axis}" x2="480" y2="{axis}" class="diagram__axis"/>' in row
+        for v in range(11):
+            assert f'<text x="{x(v)}" y="{axis + 16}" class="diagram__axis-label">{v}</text>' in row
+
+    # The rule of 68 and 95, and Chebyshev's floor for any shape.
+    rows = secs[3]["table"]["rows"]
+    for k, (_, within, outside) in zip((1, 2, 3), rows):
+        assert within == f"{inside(k):.2f}%" and outside == f"{100 - inside(k):.2f}%"
+    assert (round(inside(1)), round(inside(2)), round(inside(3), 1)) == (68, 95, 99.7)
+    for needle in ("כ-68 אחוז", "כ-95 אחוז", "כ-99.7 אחוז"):
+        assert needle in text
+    assert 1 - 1 / 2 ** 2 == 0.75 and "לפחות 75 אחוז" in text
+
+    # Skewed wages from the lead's study, Table A1 and Table 2.
+    exposed, high_earners = 931, 16
+    assert high_earners / exposed < 0.02
+    assert 19_600 - 58_600 == -39_000
+    for needle in ("931 עובדים", "19,600 פחות 58,600, כלומר מינוס 39,000",
+                   "בלי 16 העובדים", "פחות מ-2 אחוז מהקבוצה"):
+        assert needle in text, f"the page lost {needle!r}"
+
+    # z-scores on the survey's own means and standard deviations, which have
+    # to be the ones the lead prints.
+    body = ed["lead"]["body"]
+    assert "244 באוריינות קריאה" in body[2] and "236 בפתרון בעיות" in body[2]
+    for score, mu, sigma in ((302, 244, 58), (300, 236, 50)):
+        z = (score - mu) / sigma
+        assert f"z = ({score} \u2212 {mu}) / {sigma} = {z:.2f}" in text
+    assert (302 - 244) / 58 == 1 and (300 - 236) / 50 == 1.28
+    assert "58 חלקי 58 הוא 1" in text and "64 חלקי 50 הוא 1.28" in text
+    assert "סטיית תקן אחת היא 58 נקודות: מ-244, הממוצע, ל-302" in text
+
+    # The significance ratio from Table 3 of the study.
+    assert round(0.43 / 0.29, 2) == 1.48 < 1.96 < 2
+    assert round(inside(1.96)) == 95
+    assert "0.43 חלקי 0.29 הוא 1.48" in text and "1.96 סטיות תקן" in text
+
+    quiz = topic["quiz"]
+    q = next(q for q in quiz if "2, 2, 8 ו-8" in q["q"])
+    assert q["options"][q["answer"]] == f"{sd([2, 2, 8, 8]):g}"
+    q = next(q for q in quiz if "מי בולט יותר" in q["q"])
+    assert "300" in q["options"][q["answer"]], "1.28 standard deviations beats 1.00"
+    q = next(q for q in quiz if "עד שתי סטיות תקן" in q["q"])
+    assert q["options"][q["answer"]] == f"כ-{round(inside(2))} אחוז"
+    q = next(q for q in quiz if "0.43" in q["q"])
+    assert "1.48" in q["options"][q["answer"]] and "1.96" in q["options"][q["answer"]]
+
+
+def test_standard_deviation_simulator_matches_the_page():
+    """The simulator on the standard deviation page computes its own shares,
+    with an approximation of the error function, and places its own lines on a
+    0 to 500 axis. Its shares have to agree with the table the page prints at
+    every setting of the slider, its default has to land on the example the
+    page works through, and its widest setting has to stay on the axis."""
+    topic = json.loads(
+        (ROOT / "data" / "topics" / "standard-deviation.json").read_text(encoding="utf-8"))
+    src = (ROOT / "templates" / "topic.html.j2").read_text(encoding="utf-8")
+    markup = re.search(
+        r"topic\.sim\.type == 'sd-spread' %\}\s*<section.*?</section>", src, re.S).group(0)
+    script = re.search(
+        r"topic\.sim\.type == 'sd-spread' %\}\s*<script>.*?</script>", src, re.S).group(0)
+    const = {k: float(v) for k, v in re.findall(r"\b([A-Z][A-Z0-9]*) = ([\d.]+)", script)}
+
+    def slider(name):
+        tag = re.search(rf'<input type="range" id="{name}"[^>]*>', markup).group(0)
+        return {k: float(v) for k, v in re.findall(r'(min|max|step|value)="([\d.]+)"', tag)}
+
+    s_in, k_in = slider("sd-in-sd"), slider("sd-in-k")
+    mean, mark = const["MEAN"], const["MARK"]
+    assert (mean, mark) == (244, 302)
+    assert s_in["value"] == mark - mean == 58, \
+        "the default has to be the survey's 58, where 302 is one standard deviation up"
+    assert k_in["value"] == 1
+    assert "(MARK - MEAN) / s" in script
+    assert "בסטיית תקן של 58, כמו בסקר, 302 הוא סטיית תקן אחת" in script
+    assert "Math.round(lo) + ' עד ' + Math.round(hi)" in script
+    assert "העקומה היא התפלגות נורמלית עם ממוצע 244" in topic["sim"]["intro"]
+
+    # The script's erf, coefficient for coefficient.
+    p, *c = (float(v) for v in re.search(
+        r"1 / \(1 \+ ([\d.]+) \* a\);\s*var poly = \(\(\(\(([\d.]+) \* t - ([\d.]+)\) \* t"
+        r" \+ ([\d.]+)\) \* t - ([\d.]+)\) \* t \+ ([\d.]+)\) \* t;", script).groups())
+
+    def js_erf(v):
+        t = 1 / (1 + p * abs(v))
+        poly = ((((c[0] * t - c[1]) * t + c[2]) * t - c[3]) * t + c[4]) * t
+        return math.copysign(1 - poly * math.exp(-v * v), v)
+
+    assert max(abs(js_erf(i / 100) - math.erf(i / 100)) for i in range(400)) < 1.5e-7, \
+        "the simulator's erf is not the Abramowitz and Stegun 7.1.26 it claims to be"
+    assert "(erf(k / Math.SQRT2) * 100).toFixed(2)" in script
+    steps = round((k_in["max"] - k_in["min"]) / k_in["step"])
+    for i in range(steps + 1):
+        k = round(k_in["min"] + i * k_in["step"], 1)
+        shown = f"{js_erf(k / math.sqrt(2)) * 100:.2f}"
+        assert shown == f"{math.erf(k / math.sqrt(2)) * 100:.2f}", \
+            f"at k = {k} the simulator shows a share the formula does not give"
+    for k, row in zip((1, 2, 3), topic["sections"][3]["table"]["rows"]):
+        assert row[1] == f"{js_erf(k / math.sqrt(2)) * 100:.2f}%", \
+            "the simulator and the page's table disagree"
+
+    # Geometry: x = X0 - PX * score, the axis labelled 0 to 500.
+    def px(v):
+        return const["X0"] - const["PX"] * v
+
+    axis = const["AXIS"]
+    assert (f'<line x1="{px(500):g}" y1="{axis:g}" x2="{px(0):g}" y2="{axis:g}" '
+            f'class="diagram__axis"/>') in markup
+    for v in range(0, 501, 100):
+        assert f'<text x="{px(v):g}" y="202" class="diagram__axis-label">{v}</text>' in markup
+    tops = []
+    for v, cls in ((mean, "sd-mean"), (mark, "sd-mark")):
+        line = re.search(rf'<line x1="{px(v):g}" y1="(\d+)" x2="{px(v):g}" '
+                         rf'y2="{axis:g}" class="{cls}"/>', markup)
+        assert line, f"the {cls} line is not at {v:g} on the axis"
+        tops.append(float(line.group(1)))
+    assert (f'<text x="{px(mean):g}" y="52" class="diagram__axis-label">'
+            f'ממוצע {mean:g}</text>') in markup
+    assert (f'<text x="{px(mark):g}" y="52" class="diagram__axis-label sd-mark-label">'
+            f'{mark:g}</text>') in markup
+
+    # The widest setting stays on the axis, and the tallest curve, at the
+    # smallest standard deviation, stays under the labels.
+    assert mean - k_in["max"] * s_in["max"] >= 0
+    assert mean + k_in["max"] * s_in["max"] <= 500
+    assert axis - const["PEAK"] * const["S0"] / s_in["min"] >= min(tops)
+
+

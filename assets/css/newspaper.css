@@ -1656,6 +1656,13 @@ img { max-width: 100%; display: block; }
 .fpga-toggle__addr { font-size: 11px; opacity: 0.75; }
 .fpga-toggle__val { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
 
+/* סטיית תקן: שתי כיתות והעקומה הנורמלית */
+.sd-band { fill: var(--ink-faint); opacity: 0.14; }
+.sd-mean { stroke: var(--rule-dark); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.sd-area { fill: var(--ink-faint); opacity: 0.25; }
+.sd-mark { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.sd-mark-label { fill: var(--accent); font-weight: 700; }
+
 /* בוחן */
 .quiz { margin: 34px 0; }
 

@@ -1739,6 +1739,64 @@
     </figure>
     {% endif %}
 
+    {% if sec.diagram and sec.diagram.type == 'sd-two-groups' %}
+    <figure class="diagram">
+    <svg viewBox="0 0 520 280" role="img" aria-label="שני צירים של ציונים מ-0 עד 10. בכיתה א' שמונה נקודות צפופות סביב 5, ובכיתה ב' שמונה נקודות מפוזרות מ-2 עד 9. בשתיהן הממוצע 5" preserveAspectRatio="xMidYMid meet">
+    <text x="500" y="22" class="diagram__label diagram__label--strong">שתי כיתות, אותו ממוצע</text>
+    <text x="500" y="40" class="diagram__label">כל נקודה היא תלמיד, והמיקום שלה הוא הציון, 0 עד 10. הקו המקווקו הוא הממוצע</text>
+
+    <text x="500" y="66" class="diagram__label diagram__label--strong">כיתה א', סטיית תקן 0.5</text>
+    <rect x="239" y="66" width="42" height="70" class="sd-band"/>
+    <line x1="260" y1="60" x2="260" y2="136" class="sd-mean"/>
+    <line x1="40" y1="136" x2="480" y2="136" class="diagram__axis"/>
+    <circle cx="302" cy="128" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="128" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="117" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="106" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="95" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="84" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="73" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="218" cy="128" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <text x="470" y="152" class="diagram__axis-label">0</text>
+    <text x="428" y="152" class="diagram__axis-label">1</text>
+    <text x="386" y="152" class="diagram__axis-label">2</text>
+    <text x="344" y="152" class="diagram__axis-label">3</text>
+    <text x="302" y="152" class="diagram__axis-label">4</text>
+    <text x="260" y="152" class="diagram__axis-label">5</text>
+    <text x="218" y="152" class="diagram__axis-label">6</text>
+    <text x="176" y="152" class="diagram__axis-label">7</text>
+    <text x="134" y="152" class="diagram__axis-label">8</text>
+    <text x="92" y="152" class="diagram__axis-label">9</text>
+    <text x="50" y="152" class="diagram__axis-label">10</text>
+
+    <text x="500" y="180" class="diagram__label diagram__label--strong">כיתה ב', סטיית תקן 2</text>
+    <rect x="176" y="190" width="168" height="60" class="sd-band"/>
+    <line x1="260" y1="186" x2="260" y2="250" class="sd-mean"/>
+    <line x1="40" y1="250" x2="480" y2="250" class="diagram__axis"/>
+    <circle cx="386" cy="242" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="302" cy="242" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="302" cy="231" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="302" cy="220" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="242" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="260" cy="231" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="176" cy="242" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <circle cx="92" cy="242" r="4.5" class="diagram__dot diagram__dot--strong"/>
+    <text x="470" y="266" class="diagram__axis-label">0</text>
+    <text x="428" y="266" class="diagram__axis-label">1</text>
+    <text x="386" y="266" class="diagram__axis-label">2</text>
+    <text x="344" y="266" class="diagram__axis-label">3</text>
+    <text x="302" y="266" class="diagram__axis-label">4</text>
+    <text x="260" y="266" class="diagram__axis-label">5</text>
+    <text x="218" y="266" class="diagram__axis-label">6</text>
+    <text x="176" y="266" class="diagram__axis-label">7</text>
+    <text x="134" y="266" class="diagram__axis-label">8</text>
+    <text x="92" y="266" class="diagram__axis-label">9</text>
+    <text x="50" y="266" class="diagram__axis-label">10</text>
+    </svg>
+    <figcaption>{{ sec.diagram.caption }}</figcaption>
+    </figure>
+    {% endif %}
+
     {% if sec.table %}
     <figure class="datatable">
       <table>
@@ -2848,6 +2906,69 @@
   </section>
   {% endif %}
 
+  {% if topic.sim and topic.sim.type == 'sd-spread' %}
+  <section class="sim" id="sim">
+  <h2 class="topic__heading">{{ topic.sim.title }}</h2>
+  <p class="sim__intro">{{ topic.sim.intro }}</p>
+
+  <div class="sim__controls">
+  <label class="sim__control">
+  <span class="sim__control-head">
+  <span>סטיית התקן</span>
+  <output id="sd-out-sd" class="ltr"></output>
+  </span>
+  <input type="range" id="sd-in-sd" min="30" max="80" step="1" value="58">
+  <span class="sim__control-hint">בנקודות. בסקר המיומנויות, באוריינות קריאה: 58</span>
+  </label>
+  <label class="sim__control">
+  <span class="sim__control-head">
+  <span>רוחב הטווח</span>
+  <output id="sd-out-k" class="ltr"></output>
+  </span>
+  <input type="range" id="sd-in-k" min="0.5" max="3" step="0.1" value="1">
+  <span class="sim__control-hint">כמה סטיות תקן לכל צד של הממוצע</span>
+  </label>
+  </div>
+
+  <div class="gene-switch__stage" id="sd-stage">
+  <svg viewBox="0 0 520 220" role="img" aria-label="עקומה נורמלית על ציר של 0 עד 500. השטח האפור הוא הטווח סביב הממוצע, קו מקווקו מסמן את הממוצע 244 וקו אדום את הציון 302">
+  <text x="500" y="22" class="diagram__label diagram__label--strong">אוריינות קריאה, סולם של 0 עד 500</text>
+  <path id="sd-area" class="sd-area"/>
+  <path id="sd-curve" class="diagram__curve"/>
+  <line x1="40" y1="186" x2="480" y2="186" class="diagram__axis"/>
+  <line x1="265.28" y1="58" x2="265.28" y2="186" class="sd-mean"/>
+  <text x="265.28" y="52" class="diagram__axis-label">ממוצע 244</text>
+  <line x1="214.24" y1="58" x2="214.24" y2="186" class="sd-mark"/>
+  <text x="214.24" y="52" class="diagram__axis-label sd-mark-label">302</text>
+  <text x="480" y="202" class="diagram__axis-label">0</text>
+  <text x="392" y="202" class="diagram__axis-label">100</text>
+  <text x="304" y="202" class="diagram__axis-label">200</text>
+  <text x="216" y="202" class="diagram__axis-label">300</text>
+  <text x="128" y="202" class="diagram__axis-label">400</text>
+  <text x="40" y="202" class="diagram__axis-label">500</text>
+  </svg>
+  </div>
+
+  <div class="sim__readout sim__readout--three">
+  <div class="sim__stat">
+  <span class="sim__stat-label">הטווח</span>
+  <span class="sim__stat-value" id="sd-out-range"></span>
+  </div>
+  <div class="sim__stat sim__stat--strong">
+  <span class="sim__stat-label">בתוך הטווח</span>
+  <span class="sim__stat-value ltr" id="sd-out-share"></span>
+  </div>
+  <div class="sim__stat">
+  <span class="sim__stat-label">ציון התקן של 302</span>
+  <span class="sim__stat-value ltr" id="sd-out-z"></span>
+  </div>
+  </div>
+
+  <p class="sim__note" id="sd-note"></p>
+  <p class="sim__note euv-caveat">{{ topic.sim.caveat }}</p>
+  </section>
+  {% endif %}
+
   {% if topic.quiz %}
   <section class="quiz" id="quiz">
     <h2 class="topic__heading">בדקו את עצמכם</h2>
@@ -3574,6 +3695,86 @@
 
   var start = document.querySelector('.fpga-preset.is-active');
   if (start) setBits(start.getAttribute('data-bits'));
+  render();
+})();
+</script>
+{% endif %}
+
+{% if topic.sim and topic.sim.type == 'sd-spread' %}
+<script>
+/* ===== סטיית תקן: עקומה נורמלית שנמתחת ומתכווצת ===== */
+(function () {
+  var stage = document.getElementById('sd-stage');
+  if (!stage) return;
+
+  var MEAN = 244, MARK = 302;
+  var X0 = 480, PX = 0.88, AXIS = 186, PEAK = 120, S0 = 30, STEP = 2.5;
+
+  var inSd = document.getElementById('sd-in-sd');
+  var inK = document.getElementById('sd-in-k');
+  var outSd = document.getElementById('sd-out-sd');
+  var outK = document.getElementById('sd-out-k');
+  var outRange = document.getElementById('sd-out-range');
+  var outShare = document.getElementById('sd-out-share');
+  var outZ = document.getElementById('sd-out-z');
+  var curve = document.getElementById('sd-curve');
+  var area = document.getElementById('sd-area');
+  var note = document.getElementById('sd-note');
+
+  /* Abramowitz and Stegun 7.1.26: השגיאה קטנה מ-1.5e-7 */
+  function erf(x) {
+    var sign = x < 0 ? -1 : 1;
+    var a = Math.abs(x);
+    var t = 1 / (1 + 0.3275911 * a);
+    var poly = ((((1.061405429 * t - 1.453152027) * t + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t;
+    return sign * (1 - poly * Math.exp(-a * a));
+  }
+
+  function px(v) { return X0 - PX * v; }
+
+  /* השטח מתחת לעקומה קבוע: גובה השיא יורד ביחס הפוך לסטיית התקן */
+  function py(v, s) {
+    var z = (v - MEAN) / s;
+    return AXIS - (PEAK * S0 / s) * Math.exp(-z * z / 2);
+  }
+
+  function pt(v, s) { return px(v).toFixed(1) + ',' + py(v, s).toFixed(1); }
+
+  function render() {
+    var s = Number(inSd.value);
+    var k = Number(inK.value);
+    var lo = MEAN - k * s, hi = MEAN + k * s;
+    var v;
+
+    var d = 'M' + pt(0, s);
+    for (v = STEP; v <= 500; v += STEP) d += ' L' + pt(v, s);
+    curve.setAttribute('d', d);
+
+    var a = 'M' + px(lo).toFixed(1) + ',' + AXIS + ' L' + pt(lo, s);
+    for (v = Math.ceil(lo / STEP) * STEP; v < hi; v += STEP) a += ' L' + pt(v, s);
+    a += ' L' + pt(hi, s) + ' L' + px(hi).toFixed(1) + ',' + AXIS + ' Z';
+    area.setAttribute('d', a);
+
+    var z = (MARK - MEAN) / s;
+    outSd.textContent = String(s);
+    outK.textContent = k.toFixed(1);
+    outRange.textContent = Math.round(lo) + ' עד ' + Math.round(hi);
+    outShare.textContent = (erf(k / Math.SQRT2) * 100).toFixed(2) + '%';
+    outZ.textContent = z.toFixed(2);
+
+    var line;
+    if (Math.abs(z - 1) < 0.005) {
+      line = 'בסטיית תקן של 58, כמו בסקר, 302 הוא סטיית תקן אחת מעל הממוצע.';
+    } else if (z > 1) {
+      line = 'כשהפיזור צר יותר, 302 בולט יותר: ' + z.toFixed(2) + ' סטיות תקן מעל הממוצע.';
+    } else {
+      line = 'כשהפיזור רחב יותר, 302 בולט פחות: ' + z.toFixed(2) + ' סטיות תקן מעל הממוצע.';
+    }
+    note.textContent = line + ' האחוז שבתוך הטווח תלוי רק במספר סטיות התקן, ולא בגודל של סטיית התקן.';
+  }
+
+  inSd.addEventListener('input', render);
+  inK.addEventListener('input', render);
   render();
 })();
 </script>

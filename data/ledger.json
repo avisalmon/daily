@@ -1015,6 +1015,62 @@
       "source": "ישראל היום",
       "edition_date": "2026-11-20",
       "recorded_at": "2026-11-19T11:18:12+00:00"
+    },
+    {
+      "url": "https://innovationisrael.org.il/press_release/relocation-of-entrepreneurs-and-company-activities-abroad-report/",
+      "title": "",
+      "title_he": "",
+      "source": "רשות החדשנות",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
+    },
+    {
+      "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+      "title": "",
+      "title_he": "",
+      "source": "Science",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
+    },
+    {
+      "url": "https://phys.org/news/2026-12-openai-million-dollar-math-problem.html",
+      "title": "",
+      "title_he": "",
+      "source": "Phys.org (AFP)",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
+    },
+    {
+      "url": "https://www.sciencenews.org/article/learning-skills-effort-work-tech",
+      "title": "",
+      "title_he": "",
+      "source": "Science News",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
+    },
+    {
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "title": "",
+      "title_he": "",
+      "source": "AIR (מחקר אבטחה)",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/rkwjgcceql",
+      "title": "זינוק מדאיג: יותר מרבע מיזמי ההייטק שהקימו חברה בישראל עברו לחו\"ל",
+      "title_he": "",
+      "source": "Ynet — כלכלה",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "title_he": "",
+      "source": "TechCrunch AI",
+      "edition_date": "2026-12-18",
+      "recorded_at": "2026-12-17T12:28:20+00:00"
     }
   ],
   "proposed": [
@@ -44792,6 +44848,4206 @@
       "source": "Scientific American",
       "first_proposed": "2026-11-19T11:18:12+00:00",
       "last_proposed": "2026-11-19T11:18:12+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-fossil-jaws-hint-anatomical-patterns.html",
+      "title": "Fossil jaws hint at anatomical patterns among East Asian hominins, but Denisovan traits remain elusive",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/b1xdvzgbqx",
+      "title": "סערה במל\"ג בעקבות עריכה מגמתית של פרוטוקול ישיבה: \"עלול להטעות את בג\"ץ\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/crime/article/22081431",
+      "title": "גרושה של ליה מלכה שנרצחה באיילון נעצר בחשד לחטיפה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713088/",
+      "title": "נחתם הסכם שיתוף פעולה ראשון בין איגודי עובדי התחבורה בישראל ובגיאורגיה",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/music/article/22081414",
+      "title": "קרן פלס: \"פעם ראשונה שאני עושה את זה\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399403",
+      "title": "משרד הבריאות: גירית נגועה בכלבת במטעים הסמוכים לישוב יסוד המעלה שבגליל העליון",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-noise-centers.html",
+      "title": "Finding answers through the noise: Analyzing the 'hum' of data centers",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399402",
+      "title": "RSM שיף הזנפרץ ושות' רו\"ח מתרחבת לירושלים וממזגת לשורותיה את משרד א. יהודיוף ושות'",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/relationship/article/22081402",
+      "title": "הרגע המרגש של ליאל כהן מ''ווארט'': \"איך מכל הנשמות זכיתי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/weather/2026-12-16/ty-article/.premium/000001a2-7f14-d3e4-adb3-ffddfc400000",
+      "title": "יש איזו משיכה בלב כשרואים את רונה קינן מפנטזת בפיצוצייה ב־1999",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/2026-12-16/ty-article/.highlight/000001a2-7f25-d2a0-a7f3-7fa50f840000",
+      "title": "הסתלקה ממשלת נתניהו. השינוי מיידי, העונג מתפשט בגוף",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399399",
+      "title": "הפרקליטות עררה על העברת חוטף ורוצח ספיר נחום ז\"ל למעצר בפיקוח אלקטרוני",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-gold-hidden-molecular-coat-oxygen.html",
+      "title": "Gold's hidden molecular coat determines whether oxygen is reduced to water or hydrogen peroxide",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-rare-fossils-pit-bull-raptors.html",
+      "title": "Rare fossils of 'pit bull among raptors' found in southern Alberta",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/recipes/article/22062974",
+      "title": "הירק שעושה את כל ההבדל: פאד קפאו ביתי כזה עוד לא אכלתם",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/restaurant-reviews/article/22080627",
+      "title": "שנים פסלתי את בית הקפה הזה בתל אביב. מתברר שטעיתי",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "source": "Quanta Magazine",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/letters/2026-12-16/ty-article/.highlight/000001a2-7f53-d2a0-a7f3-7ff7af710000",
+      "title": "יש הבטחות שחובה להפר. ההיסטוריה מוכיחה זאת",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567756#utm_source=RSS",
+      "title": "מנהל רשות המסים שי אהרונוביץ': \"אין על הפרק העלאת מע\"מ\"",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/local/article/22081001",
+      "title": "\"אין בכוונתנו להרוג אותך\": האקרים איראניים תקפו חברה ישראלית מהתעשייה הביטחונית",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22081228",
+      "title": "\"מכבי תל אביב סיימה את העונה, היא רוצה להרוויח מיליון וחצי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22081038",
+      "title": "אלונה סער: \"איך זה לא מרעיד את המדינה?\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567687#utm_source=RSS",
+      "title": "2 אנשי או\"ם נהרגו מירי בשוגג של פגז צה\"ל בסוריה",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567762#utm_source=RSS",
+      "title": "התקן שמשנה את דוחות הנדל\"ן המניב: מה המשקיעים חייבים לדעת",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/cagily-whipping-up-protesters-netanyahu-stokes-a-fire-that-could-burn-israel-and-himself/",
+      "title": "Cagily whipping up protesters, Netanyahu stokes a fire that could burn Israel — and himself",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713090/",
+      "title": "צה\"ל: פגז שלנו פגע בשוגג במתקן של האו\"ם בדרום סוריה",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/in-eisenkots-hometown-pride-over-israels-first-mizrahi-pm/",
+      "title": "In Eisenkot’s hometown, mixed feelings over Israel’s first PM of Middle Eastern descent",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399393",
+      "title": "פועל בן 28 נפצע בינוני במפעלי שאן",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/blacklist/2026-12-16/ty-article/.highlight/000001a2-7f28-df23-afba-7ffc3e9e0000",
+      "title": "אישה נוסעת לבקר חברה גוססת, ונתקלת במפגין שלא נותן לה לעבור",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/world-news/usa/article/22080968",
+      "title": "קלינטון מזהירה מפגיעה באיזנקוט: \"נתניהו לא יעצור\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-tiny-fractures-reveal-metal-fatigue.html",
+      "title": "Some cracks close on their own: What tiny fractures reveal about metal fatigue",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-worthy-california-bee-diversity-revealed.html",
+      "title": "A buzz-worthy map: California's bee diversity revealed",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/defense/article/22081128",
+      "title": "ירי ארטילרי של צה\"ל פגע במוצב או\"ם באזור החרמון: שני חיילי או\"ם נהרגו",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/rjidwqlwme",
+      "title": "פגז ארטילרי של צה\"ל פגע במתקן או\"ם בסוריה: 2 הרוגים ופצועים מהכוח הבינלאומי",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://toi.li/bcetA3",
+      "title": "Does Eisenkot have a new approach to the Palestinians? - Sponsored Content",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000",
+      "title": "שני חיילים של האו\"ם נהרגו ועוד כמה נפצעו מירי ארטילרי של צה\"ל בסוריה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567670#utm_source=RSS",
+      "title": "פתיחה מעורבת בוול סטריט; מניית אבן קיסר צוללת ביותר מ-50%",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/relationship/article/22080425",
+      "title": "טליה עובדיה על הטיפולים: \"אין לנו את הזמן\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22080999",
+      "title": "אחרי כמעט שנתיים: הדר מרקס נפרדה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399389",
+      "title": "דיווח ראשוני: ירי ארטילרי שסטה ממסלולו פגע במוצב או\"ם בסוריה, מספר נפגעים",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+      "title": "What Happened to 3dfx",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22080615",
+      "title": "בלוגרית הטיולים בוחרת: 5 היעדים הכי שווים לחגיגות הסילבסטר",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567620#utm_source=RSS",
+      "title": "ת\"א 35 מתחזק בהובלת מניות השבבים, הירידות בנדל\"ן ובנפט וגז מעמיקות",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399384",
+      "title": "ילדה בת 8 נפצעה בינוני מפגיעת מרכב בבאר שבע",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22080594",
+      "title": "רה\"מ איזנקוט נפגש עם שגריר האמירויות: \"דנו בדרכים לחיזוק היחסים\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-treetops-forest-floors-fossil-teeth.html",
+      "title": "From treetops to forest floors: Fossil teeth reveal how dinosaurs fed at different heights",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/design/article/22080821",
+      "title": "רשת מקס סטוק פותחת סניף חדש - במיקום ציורי",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22080787",
+      "title": "קריאה מפתיעה לפורטלנד: לוותר על שחקן מוביל מיידית",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22080662",
+      "title": "אדל פיש מ\"ווארט\": \"חתכתי את עצמי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713086/",
+      "title": "בית המשפט הורה לשחרר את ארבעת החשודים בהפרות הסדר בירושלים, המשטרה תגיש ערר",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/recipes/article/22078332",
+      "title": "לא רק מנה ראשונה: המרק החורפי שהוא ארוחה שלמה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22080664",
+      "title": "ספיר בורגיל פותחת פרק חדש אחרי הגט: \"כמה חיכיתי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7efa-d2a0-a7f3-7ffed04e0000",
+      "title": "גולן: נטפל במגפת הסקביאס בבתי הכלא הביטחוניים, לא נתיר התעללות באסירים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sy8mcglwxl",
+      "title": "הבעל שנקשר לפרשת פיצוץ הרכב באיילון נעצר: חשד שחטף אדם כדי לסחוט אותו",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/law/article/22080610",
+      "title": "פרסום ראשון: זה ההרכב המסתמן של הוועדה לבחירת שופטים",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567618#utm_source=RSS",
+      "title": "כוח לרוכשי הדירות, עליית סיכון לבנקים, תחמושת לביטחוניות: התחזית של מידרוג",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399375",
+      "title": "בתו של ג'וני דפ לקחה לוק מהמסלול של שאנל - ועשתה את זה טוב יותר",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/the-edge/2026-12-16/ty-article-magazine/.highlight/000001a2-7e49-d04e-adbf-7f5b2d980000",
+      "title": "האם רנואר צייר אהבה בין שתי נשים? ביקור בתערוכה שוברת שיאים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.23815",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399373",
+      "title": "לילי קולינס פגשה את הכפילה שלה - ולא נעים לנו להגיד מי התלבשה טוב יותר",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-underwater-track-giant-amazonian-fish.html",
+      "title": "Underwater recorders help track giant Amazonian fish",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399371",
+      "title": "מירן בוזגלו תחת הרדמה מקומית - זה השינוי שבחרה לעשות בפנים",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713084/",
+      "title": "2 עובדים נפצעו בינוני בנפילה מגובה בפתח תקווה ובעמק המעיינות",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/tv/article/22079117",
+      "title": "כרישה חדשה: הכירו את שלי הוד מויאל - המצטרפת החדשה ל\"הכרישים\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/food/2026-12-16/ty-article-magazine/.premium/000001a1-c56d-d0f7-adfb-f56d42850000",
+      "title": "\"הפוך עם חלב רגיל תמיד היה הבסט סלר שלנו\": האם תמה מהפכת תחליפי החלב?",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/underthesun/2026-12-16/ty-article/.highlight/000001a2-7e39-df23-afba-7efda84e0000",
+      "title": "גם בשמאל, כולנו היינו ביביסטים. עכשיו אפשר להתעורר מהסיוט",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/the-edge/2026-12-16/ty-article/.highlight/000001a2-7f00-d3e4-adb3-ffc974fb0000",
+      "title": "סוד המשיכה של GTA לא טמון באלימות, אלא בחופש לרמוס את הכללים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079626",
+      "title": "מתמודדות עם גיל המעבר? 4 הרגלי ערב שכדאי לשנות",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-16/ty-article-review/.premium/000001a2-7e47-d61b-a7ef-fe5fc3c60000",
+      "title": "\"הנוקמים: עלייתו של ד\"ר דום\": שיר הלל למוות ההרואי ולהרס המלחמה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22080487",
+      "title": "בעקבות חשיפת \"היום\": דנילוביץ' לאיזנקוט - הכפף את רשות הבדואים למשרד רה\"מ",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/magazine/shishabat/article/22080317",
+      "title": "הפדופיל החל לשוחח עם הילד בבריכה - ולמה שקרה אח\"כ לא ציפה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22080533",
+      "title": "עדן הראל משתפת בקושי: ''אני מודה, אני לא מצליחה''",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/beloved-for-her-jewish-covers-viral-scottish-singing-sensation-morgan-hits-the-london-stage/",
+      "title": "Beloved for her Jewish covers, viral Scottish singing sensation Morgan hits the London stage",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713077/",
+      "title": "לאחר פינוי 45 דיירים: משרד הבריאות הורה על פינוי כלל דיירי \"מבטח אור\" בגדרה",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/business/article/22080485",
+      "title": "בית הדין הוציא צו ארעי - פייסבוק ישראל מתעלמים ולא מקיימים אותו",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/reviews/article/bj9b11beb7x",
+      "title": "הקאמבק של סוני במבחן: אוזניות הדגל של פעם מול הדור החדש",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399363",
+      "title": "רוכב אופנוע בן כ-20 נפצע בינוני מפגיעת משאית בכביש 406",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/cellebrite-aqcuires-vetric-for-60m/",
+      "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/travel/2026-12-16/ty-article-magazine/.premium/000001a2-7e44-df23-afba-7efc82da0000",
+      "title": "בקורלאונה מבקשים להיפרד מ\"הסנדק\": קנס של 500 יורו על סלפי בקברי הבוסים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-cartwheeling-snake-evolution.html",
+      "title": "What can a cartwheeling snake teach us about evolution?",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/.premium/000001a2-7ef5-df23-afba-7efdc3360000",
+      "title": "זלנסקי: אפרוש אם זה יביא לידי סיום המלחמה; רוסיה ואוקראינה החליפו שבויים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22079018",
+      "title": "אחרי 42 שנה: עיר בצרפת ביטלה את הברית עם רחובות",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/",
+      "title": "Scientists discover first new U.S. land mammal in eight decades",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22080160",
+      "title": "אחרי 134 שנה: ייחנך אצטדיון חדש בעלות 1.3 מיליארד ליש\"ט",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/massive-bot-network-said-to-have-powered-netanyahu-aides-pro-qatar-campaign/",
+      "title": "Massive bot network said to have powered Netanyahu aides’ pro-Qatar campaign",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/live-daily-briefing-dec-16-are-hamas-and-israel-really-on-board-with-the-trump-peace-plan/",
+      "title": "Live! Daily Briefing Dec. 16 – Are Hamas and Israel really on board with the Trump peace plan?",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sjkulblw7g",
+      "title": "ברוסיה של פוטין, גם \"פליקס הברזל\" מעידן הטרור האדום חוזר להיות גיבור",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politi/2026-12-16/ty-article/.premium/000001a2-7f0e-de8a-abe2-7f1e315b0000",
+      "title": "הרב הירש: אין מקום לשום אדם חרדי בצבא",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/fashion/article/22078497",
+      "title": "עד 70% הנחה ו-1+1: מבצעי סוף העונה החלו",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713060/",
+      "title": "אורית קוטב תמונה למנכ\"לית משרד העבודה, גיל ריבוש - למנכ\"ל משרד הרווחה",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399354",
+      "title": "פועל בן 67 נפצע בינוני לאחר שנפל מגובה בפתח תקווה",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/geopolitics/article/22080126",
+      "title": "בדרך לטראמפ עם כוורת חסרה: למה איזנקוט מחכה?",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567749#utm_source=RSS",
+      "title": "שלושה יזמים בני 26 מוכרים את הסטארט־אפ שלהם ב־60 מיליון דולר",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22080084",
+      "title": "מי משקר \"בשם גדולי התורה\"? מאחורי המרד של פרוש ושטארק",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/music/article/22077741",
+      "title": "ג'סטין טימברלייק הפך מכוכב פופ אהוב לדוש ממוצע",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22080099",
+      "title": "רוסלנה רודינה מתוסכלת: \"לא עושה לי טוב\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22080179",
+      "title": "עילאי בן סימון נפגש עם בכירי מכבי תל אביב - שהכריעו את עתידו",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399349",
+      "title": "ראש הממשלה גדי איזנקוט ייפגש עם השגריר האקבי",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/hyaac11gz7e",
+      "title": "הקבלנים מדווחים על פחות הטבות מימון? חוזי המכר חושפים תמונה אחרת",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-pressure-linked-higher-problem-gambling.html",
+      "title": "Pressure to 'be a man' linked to higher risk of problem gambling",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567640#utm_source=RSS",
+      "title": "כך נערכים בבתי ההשקעות בישראל להמשך הטלטלות בשוק",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567726#utm_source=RSS",
+      "title": "קרדיולוגים מזהירים: החיסרון של יין אדום עולה על היתרונות",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/magazine/2026-12-16/ty-article/.highlight/000001a2-7efc-d3e4-adb3-fffdd1780000",
+      "title": "לראשונה זה שלוש שנים ראיתי מהדורת חדשות שלמה בטלוויזיה וחייתה נפשי",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/food-news/article/22079411",
+      "title": "\"מקום שאמור להיות הפנינה של המרכז - איך הכל פה סגור ועזוב?\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sy8c6bxbxl",
+      "title": "איזנקוט ממשיך לאייש את הכוורת: מינה את היועץ המדיני של שרון ואולמרט",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/meta-responds-israel-whatsapp-ai-agents-injunction-instinct/",
+      "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article-magazine/.premium/000001a2-7029-de6e-a7a2-ff6f28ca0000",
+      "title": "בלב הרי סנטה מוניקה מתקיים דרבי יצרי של הכדורסל היהודי בלוס אנג'לס",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22080101",
+      "title": "הרגע המפחיד של בן כספית: \"ראיתי את חיי חולפים לנגד עיניי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399346",
+      "title": "גדי איזנקוט מינה יועץ מדיני - ויש לו כבר ניסיון עם ראשי ממשלה בעבר",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713040/",
+      "title": "רה\"מ איזנקוט החליט למנות את שלום תורג'מן ליועצו המדיני",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/trending-online/article/22079897",
+      "title": "\"אנחנו החילונים הכי גזענים כלפי החרדים\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/business/consumers/article/22079943",
+      "title": "פרסום ראשון: יעקבי מעלה מחירים ב־10% החל מינואר",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567747#utm_source=RSS",
+      "title": "משנה למנכ\"ל בנק ירושלים: \"המתנה הכי גדולה של השוק החוץ-בנקאי היא בנק ישראל\"",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22079837",
+      "title": "יאיר גולן: \"אפעל לשפר את תנאי האסירים הביטחוניים\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-older-workers-ai-era.html",
+      "title": "Training alone not enough for older workers in the AI era",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "title": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22079831",
+      "title": "חיה זנזורי על הקטע שלא שודר ב\"ווארט\": \"הורידו בעריכה. לא פייר\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7e84-d04e-adbf-7f9fb02b0000",
+      "title": "בקרוב נצטרך לפרק רבבות סוללות רכב מסוכנות. כך תנוטרל פצצת הזמן הזאת",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/offside/article/22079891",
+      "title": "אופירה אסייג במסר ליו\"ר ההתאחדות: \"אייל ברקוביץ' לא מועמד?!\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/hjk1wgxzxe",
+      "title": "החוקר זיהה חבלות על פני האישה שנחשדה בגניבת רכב: בעלה נעצר - והואשם בתקיפה",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/offside/article/22079534",
+      "title": "הכוכב האנטי-ישראלי: \"אתחתן עם עוד נשים, לאשתי אסור להתנגד\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713030/",
+      "title": "שרת המדע הנכנסת תאיר איפרגן: \"נפעל להשבת החוקרות והחוקרים הישראלים מחו\"ל\"",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+      "title": "Scientists make healthier bread using an ingredient we usually throw away",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article-magazine/.premium/000001a2-7882-d417-a5fe-fc8b23140000",
+      "title": "שנים לפני אלן טיורינג, שלושה מתמטיקאים פולנים כבר פיצחו את האניגמה הנאצית",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/bkkxjgezqx",
+      "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/tv/article/22079544",
+      "title": "אחרי 10 מיליון צפיות: נטפליקס חידשה את הסדרה לעונה שנייה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/h1jdubewme",
+      "title": "יאיר גולן: \"נבחן מחדש בהקדם האפשרי את המדיניות בבתי הכלא\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399342",
+      "title": "איתמר בן גביר מגיב לדברי יאיר גולן: \"יריקה בפרצופן של המשפחות השכולות\"",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22079833",
+      "title": "המבחן של עיראק: ראש הממשלה הורה לפרק יחידות ב\"כתאיב חיזבאללה\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399341",
+      "title": "במשרד הפנים התקיים היום טקס כניסתו לתפקיד של סגן שר הפנים ח\"כ יעקב אשר",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/recommendations/article/22077718",
+      "title": "הסוד לביצה קשה מושלמת: השלב שאסור לכם לדלג עליו",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/hyx4geogqx",
+      "title": "\"יום שלישי התחלתי טיפול - עוד שבועיים אני בג'ינס מגן חובה?\": מתי רואים תוצאות אמיתיות, ולמה אסור להפסיק לבד?",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-archaeologists-indigenous-pottery-vessel-turks.html",
+      "title": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399337",
+      "title": "רוכב אופנוע נפצע במהלך רכיבה סמוך לאילת - מצבו בינוני",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/health/article/22079588",
+      "title": "הרופא הבכיר הכה רוכב אופנוע ללא סיבה - ויקבל נזיפה בלבד",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22079406",
+      "title": "\"דוב רדף אחרי שחקן שלי, הוא היה מבועת ולא חזר לשחק מאז\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/sports-economics/article/22079474",
+      "title": "ברצלונה עקפה את ריאל מדריד, אבל הכסף הגדול נמצא במקום אחר",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/travel/travel-in-israel/article/22079558",
+      "title": "המים חזרו לזרום בשמורה: המבצע שהשיב את הזרימה לנחל הצפוני",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399334",
+      "title": "רוכב אופנוע נפצע במהלך רכיבה סמוך לערערה בנגב - מצבו בינוני",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-16/ty-article-magazine/.highlight/000001a2-794a-de8a-abe2-795aa4390000",
+      "title": "רונה קינן: \"למה אנשים תמיד רוצים למות איתי? מה זה אומר עליי כמוזיקאית?\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/travel/travel-abroad/article/22079364",
+      "title": "4,000 איים באמצע הנהר: הצד שלא הכרתם של דרום־מזרח אסיה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/law/article/22079582",
+      "title": "פרסום ראשון: זה המנכ״ל הזמני של משרד המשפטים",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/rkjctle11qg",
+      "title": "סעודיה מצננת התלהבות, ומציבה תנאים לאיזנקוט: \"אם יסכים - נארח אותו בריאד\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-ai-words.html",
+      "title": "AI writing assistants may be changing more than the words we use",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713016/",
+      "title": "לאורך חופי ישראל המצוקים קורסים, והרשויות המקומיות נותרות ללא מענה: \"סכנת נפשות ממשית\"",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "source": "Ars Technica AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/romanian-holocaust-institute-calls-for-probe-of-far-right-senator-over-denial-comment/",
+      "title": "Romanian Holocaust institute calls for probe of far-right senator over denial comment",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-16/ty-article-magazine/.premium/000001a2-7e46-d04e-adbf-7f5f6ec60000",
+      "title": "בין משבר אנרגיה לחשש ממחאה: איראן בפתחו של חורף קשה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/other/2026-12-16/ty-article-magazine/.premium/000001a2-7a90-d2a0-a7f3-7bb45baf0000",
+      "title": "המתכון של ספורטאי העבר להפגת הריקנות אחרי הפרישה פשוט: לרוץ מרתון",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/business/real-estate/article/22030381",
+      "title": "למכור דירה בעידן ה-AI",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399325",
+      "title": "פרטנר ממנה את אילן לדרר לסמנכ\"ל עסקים גלובליים ופיתוח עסקי",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.maariv.co.il/breaking-news/article-1399322",
+      "title": "הפגנת הימין בקפלן: מדור ההסתה במשטרה יבחן את תנאי המחאה",
+      "source": "מעריב",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22079424",
+      "title": "אחרי שחטפה ביקורת: ח\"כ מהדמוקרטים משכה את הצעת החוק הפרובוקטיבית",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/films/article/22078967",
+      "title": "אחרי 7 שנות אכזבה ממארוול: \"הנוקמים: עלייתו של ד\"ר דום\" מפתיע לטובה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/municipal/article/22079217",
+      "title": "מ-40 דקות לכמעט אפס: שיתוף הפעולה של ת\"א והעיר הדרומית",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/cyber-job-offers-122026/",
+      "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/truevault",
+      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-california-landmark-plastics-law-millions.html",
+      "title": "California's landmark plastics law could prevent millions of tons of waste",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/business/real-estate/article/22062316",
+      "title": "צבע השנה של פנטון הוא כחול־ירוק. איך חיים איתו בבית?",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713009/",
+      "title": "צו מניעה נגד מטא: לא תוכל להגביל עוד את פעילותם של כלי בינה מלאכותית מתחרים בווטסאפ",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/syl581gwxx",
+      "title": "סערת \"מס BBC\" על כל משפחה בבריטניה: \"לא ניתן שיקרוס, זו תהיה דעיכה לאומית\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/s1okaakzqx",
+      "title": "שעון החול של איזנקוט והחרדים מתהפך - והבהרת הרב הבכיר: \"אף חרדי לא יתגייס\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+      "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/hy2v8cyzme",
+      "title": "ביי ביי לסופגניות: חמישה ישראלים מספרים איך ירדו במשקל",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22079199",
+      "title": "\"נכנעת ללחצים\", \"מסע שקרים\": קרב גרסאות בין הליכוד לממשלת איזנקוט",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22079089",
+      "title": "גיא פתח את דלת ביתו וגילה את יעל אישתו ברגע מטורף: \"לא ידעתי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22079231",
+      "title": "כוכב ''גולסטאר'' שיתף בכאב: ''איבדנו בהפלה את התאומים''",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22079219",
+      "title": "אחרי שאיבדו תאומים: כוכב \"גולסטאר\" ואשתו מצפים לבן",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22079209",
+      "title": "בנו של בכיר חמאס חוסל מהאוויר במרכז רצועת עזה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/local/2026-12-16/ty-article/.premium/000001a2-7e40-d2a0-a7f3-7fe4fd370000",
+      "title": "מערכת מים שהתגלתה מעידה שירושלים יצאה מהחומות כבר לפני 2,800 שנה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22078657",
+      "title": "ג'ה מוראנט הרתיח את ניקולה יוקיץ': \"שיבוא, לא קשה למצוא אותי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567736#utm_source=RSS",
+      "title": "גייסה 2 מיליארד בתוך חצי שנה: סייארה מזנקת לשווי של 20 מיליארד דולר",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/713002/",
+      "title": "השינוי בפורמולה של מטרנה בדרך לבית המשפט: \"מדובר באלפי תינוקות\"",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-16/ty-article-review/.premium/000001a2-7e1c-d6a5-a9b3-7f3e283b0000",
+      "title": "\"חולית: חלק שלישי\": סיום קודר וראוי לטרילוגיית מדע בדיוני שאין לה מתחרים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/music/article/22078622",
+      "title": "שנה ו-3 חודשים אחרי הפרידה: גרושתו של נתן גושן יוצאת לדרך חדשה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/rymq3jxzxl",
+      "title": "\"קו חם\" לאלימות: צעיר הקים קו טלפוני לחסידי ברלנד לתקיפת ערבים ושוטרים",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22078567",
+      "title": "מטיסה ומלון ב-299 דולר ועד ספא והופעות: הדילים לחופשות החורף",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
+      "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/",
+      "title": "California’s ocean is turning tropical amid a devastating heat wave",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/food-news/article/22078734",
+      "title": "הווייז של המסעדות: האתר הישראלי החדש שיחסוך לכם כאב ראש",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/hj11k1xxwql",
+      "title": "חשד לניסיון אונס בראשון לציון: שלף אישה מהרכב באיומי סכין, היא נאבקה והצליחה להבריחו",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/trending-online/article/22078091",
+      "title": "טל גלבוע: \"שלמה פילבר פישל ובגדול\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/2026-12-16/ty-article-magazine/000001a2-7b5d-df23-afba-7bfd22de0000",
+      "title": "\"נדודי שינה בלתי פוסקים מיום שבאתי לעיר הארורה הזאת\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/health/article/22078863",
+      "title": "לפתוח שנה חדשה בלי סיגריות: מטיסה לתאילנד ועד עור פנים רענן - 10 דברים מדהימים שקורים לגוף ולכיס",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/beauty/article/22078192",
+      "title": "בהשראת השטיח האדום: 5 תסרוקות ערב שאפשר לעשות לבד בבית",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-airbnb-evictions.html",
+      "title": "Airbnb data may help predict evictions, researchers find",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7ba5-df23-afba-7bfd783c0000",
+      "title": "\"נחיל\" היא מילת המפתח למצב העניינים האנושי",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/world-news/europe/article/22078069",
+      "title": "בגלל שהאב שירת בצה\"ל: משפחה יהודית ברחה מהולנד",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/fashion/article/22078832",
+      "title": "תכוונו שעונים: סייל החורף של זארה מתחיל הערב",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/study/2026-12-16/ty-article-magazine/.premium/000001a2-7d65-d2a0-a7f3-7fe551ac0000",
+      "title": "הנרטיב החדש של נוטשי העולם החרדי",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22078504",
+      "title": "12 שנה אחרי הקרבות וההרס: נמל התעופה ייפתח מחדש",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/712994/",
+      "title": "המרוץ לתקציב המדינה: אם לא יאושר עד 9 במאי, הכנסת תתפזר",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22078653",
+      "title": "היועמ\"שית לכנסת הודיעה לח\"כים: בלי תקציב עד מאי - הכנסת תתפזר",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22077436",
+      "title": "מארינה מקסימיליאן: \"אני כבר לא מפחדת\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-magazine/.premium/000001a2-7d92-d04e-adbf-7d9bd6c30000",
+      "title": "מבט מגרמניה על האנטישמיות פוסט 7 באוקטובר",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22078631",
+      "title": "נעצר עם סוכריות קנאביס וניצל מעונש מוות: הכדורסלן שוחרר מהכלא",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/fashion/article/22078693",
+      "title": "נוצות, פרנזים וגלאם: הפופ-אפ המסקרן שנוחת בביג גלילות",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/712993/",
+      "title": "הגשמים יתחזקו הערב: המשטרה מזהירה מפני הצפות ושיטפונות",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/music/2026-12-16/ty-article/.premium/000001a2-7e60-dfbc-abab-fefeb6960000",
+      "title": "דודו טסה וברי סחרוף תובעים מיליון שקל מחברת יס בגין הפרת זכויות יוצרים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-magazine/.premium/000001a2-7db9-df23-afba-7ffd3ab40000",
+      "title": "הותקפתי על ידי דוב וראיתי את האור",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/712991/",
+      "title": "לראשונה זה כ-40 שנה: צה\"ל קובע פרופיל רפואי חדש – 70",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22078441",
+      "title": "אילנית לוי: \"איך אני קמה מהסיטואציה הזאת\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wild-history-of-chemistry/",
+      "title": "The weird and wild history of chemistry",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/avengers-doomsday-movie-review/",
+      "title": "ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אותו",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/local/article/22078540",
+      "title": "ההורים שהגישו ייצוגית נגד מטרנה: \"אם לא תוקם ועדה, נפנה לבדיקה בגרמניה\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.davar1.co.il/712976/",
+      "title": "יו\"ר ההסתדרות: \"פקידים שחולמים על הפרטת הרכבת או נמל אשדוד - שלא ינסו אותנו\"",
+      "source": "דבר",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/business/consumers/article/22078538",
+      "title": "שדרות מזנקת - ומה עם קריית שמונה? כך התאוששו הערים שנפגעו במלחמה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/food/recommendations/article/22063115",
+      "title": "הטעות שאתם עושים בשתיית תה עלולה להזיק לבריאותכם",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7da7-d04e-adbf-7dbf1a800000",
+      "title": "הפתעות קטנות ברחוב רופין",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567710#utm_source=RSS",
+      "title": "הטעות המרכזית בהשקעות ועם איזה נתון לפתוח את הבוקר",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7bb7-d3e4-adb3-ffff1e560000",
+      "title": "האם זהו סופו של מישל וולבק?",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-review/.premium/000001a2-7b96-d2a0-a7f3-7bb67eb40000",
+      "title": "אוהביו של יואב בלום עלולים להיות מאוכזבים מספרו החדש",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/idf-launches-new-medical-profile-to-allow-more-draftees-into-combat-service/",
+      "title": "IDF launches new medical profile to allow more draftees into combat service",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/music/article/22078066",
+      "title": "16.5 מיליון שקל: שיא חדש בסכומים שירוויחו המוזיקאים בישראל",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b86-de8a-abe2-7b968a000000",
+      "title": "איך מספרים על אודות אסון?",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-review/.premium/000001a2-7b73-d04e-adbf-7b7ba10f0000",
+      "title": "\"צמה צרפתית\" חוקר בתבונה את התא המשפחתי",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/world-basketball/article/22078310",
+      "title": "אחרי 8 שנים: המועמד המוביל למכבי תל אביב חזר לאקסית",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/politics/article/22078351",
+      "title": "\"תישאר אצלי\": הקרב על ועדת העבודה והרווחה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+      "title": "The secret to a longer life may involve less protein, not fewer calories",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22078342",
+      "title": "ליאל כהן מ''ווארט'' שלחה מסר חד אחרי האירוסין: ''היה שווה לרדת''",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/you-may-find-interesting/article/22078308",
+      "title": "תופעה שגדלה: מורים וגננות בני 45-55 כבר חושבים על פרישה מוקדמת. יוסי ארביב מסוכנות הביטוח לפידים מסביר איך להיערך",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/gaming/article/rkkdbkez7g",
+      "title": "לצאת לדייט עם נתניהו: המשחק שמבטיח רומנטיקה, ערפדים והזדמנות להציל את ישראל",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/education/article/22078312",
+      "title": "\"מה מפריע לך?\": המורה שיתף שהוטרד מינית על ידי מורות - אלו התגובות שקיבל",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/food/10-recipes/2026-12-16/ty-article-magazine/0000017f-f50d-d318-afff-f76fb6c80000",
+      "title": "עוגה לשבת חורפית: 26 הצעות שקשה לסרב להן",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2591748-the-real-reason-you-argue-with-the-people-you-love-the-most/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "The real reason you argue with the people you love the most",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/bj5k7kgzml",
+      "title": "אכלו פגר של היפופוטם: בת 12 וארבעה נוספים מתו מאנתרקס",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22076947",
+      "title": "בהפועל תל אביב פועלים להשבתו של צחי רייכנשטיין",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b4e-d3e4-adb3-ffcf15760000",
+      "title": "\"הייתי מחייב את חברי הכנסת לקרוא את אריסטופנס\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/travel/tourism-news/article/22078178",
+      "title": "70 שעות עבודה על הראש בלבד: תולעת החול שנחשפה במדבר",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b40-de8a-abe2-7b50c41d0000",
+      "title": "דמות האנטי־גיבור הופיעה ברוק הישראלי הרבה לפני להקת תמוז",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/tech/animals/article/22071682",
+      "title": "תקיפת הצבוע: אין סיבה לבהלה – אבל כדאי לשמור על חיות המחמד",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/000001a2-7e33-de8a-abe2-7e33c7b40000",
+      "title": "על רקע המחסור בלוחמים, צה\"ל הגדיר פרופיל רפואי חדש",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b31-d3e4-adb3-fff9a6f90000",
+      "title": "יִשְׂרָאֵל עַל מָה אַת עוֹמֶדֶת",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/localy/article/22077404",
+      "title": "טל טיטו על הפרידה מתמיר: \"קיבלתי סטירת לחי\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/bynw11ygw7g",
+      "title": "השינוי במטרנה: 2,783 אמהות התלוננו על שלשולים וכאבי בטן אצל התינוקות",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/local/article/22077997",
+      "title": "נבחרתם, עכשיו צריך לבצע: 5 הדרישות של הצפון מהממשלה החדשה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/forreal/global/article/22077968",
+      "title": "אחרי שחזרו לבריטניה: הארי ומייגן בתמונה משפחתית נדירה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/eisenkot-slams-racist-events-in-jerusalem-after-anti-government-rioters-target-arabs/",
+      "title": "Eisenkot slams ‘racist events’ in Jerusalem after anti-government rioters target Arabs",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/news/local/article/22077970",
+      "title": "שלב ההוכחות: זוהו שרידי כתובות שמאשרים - יעל הרגה את סיסרא",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/you-may-find-interesting/article/22077985",
+      "title": "ראיון עם יוסי ארביב, בעלים סוכנות הביטוח \"לפידים\": עם משכורת של מורה, כל שקל מיותר כואב - אז למה כל כך הרבה מורים משלמים יותר מדי על ביטוחים?",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22077760",
+      "title": "לא גיא אסולין הבא: היתרון הגדול של אוריין גורן בברצלונה",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22077406",
+      "title": "לא אוכמניות: הפרי שמומלץ לאכול כדי להאט את תהליכי ההזדקנות",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/culture/music/article/22077345",
+      "title": "שייקה לוי ו''הגשש החיוור'' קיבלו דרישה: \"באו אלינו מאחורי הקלעים\"",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.israelhayom.co.il/sport/sports-economics/article/22077883",
+      "title": "סודות מחדר ההלבשה: דיסני תספק הצצה נדירה לפריז סן ז'רמן",
+      "source": "ישראל היום",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/bkl6bylbmx",
+      "title": "ועדת חקירה ממלכתית: האמון מתחיל מההרכב",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/bkwtxrybxx",
+      "title": "הזנחה מזעזעת בפלורידה: דביבון מחמד הרג תינוקת שהושארה לבד בפעוטון",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/ry62x01z7l",
+      "title": "באבן קיסר מנסים להרגיע: \"החברה בריאה, ממשיכים בכל הכוח ונכנסים לתהליך מכירה\"",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-weak-pneumococcus-strains-antibiotics-effective.html",
+      "title": "Shared weak spots in pneumococcus strains could make existing antibiotics more effective",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-embryos-genetic-cleanup-crew-environmental.html",
+      "title": "Embryos have a genetic cleanup crew, but environmental pH can disrupt its work",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/yokra14992447",
+      "title": "משבר אמון",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+      "title": "Chemical clue leads custom AI model to new family of superconductors",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-reveals-proteins-rewire-hidden-communication.html",
+      "title": "When shape becomes signal: New study reveals how related proteins rewire their hidden communication networks",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "Heat therapy has become the hot new thing for a healthy life",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/000001a2-7e42-d04e-adbf-7f5b8cc10000",
+      "title": "עמית נפגש עם חיות ופוגלמן; סולברג הציע לבדוק עוד מועמדים לראשות ועדת החקירה הממלכתית",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sybz1jgwmx",
+      "title": "נשיא העליון עמית נפגש עם חיות ופוגלמן: \"המועמדים לראשות ועדת החקירה הממלכתית\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/food/recipes/2026-12-16/ty-article-recipe/.premium/000001a2-79cb-de8a-abe2-79db15310000",
+      "title": "שלוש דייסות ששווה לקום בשבילן בבוקר",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/digital/podcast/2026-12-16/ty-article-podcast/000001a2-7e34-d2a0-a7f3-7fb4bf1d0000",
+      "title": "ההחלטה מול בנט, הרגיעה של ליברמן והסרטון - הרגעים שהביאו ממשלה חדשה | פרק אחרון",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sk64k0jw7l",
+      "title": "צה\"ל הכריז על פרופיל רפואי חדש | זו המשמעות",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/food/2026-12-16/ty-article-magazine/.premium/000001a2-73b5-d7a0-a3ae-73fd65440000",
+      "title": "יאנקלנג (פישה) טנאפון: \"אני חי פה ומרוויח כישראלי. אני מקווה להישאר במסעדה לתמיד, זה הבית שלי\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-ai-life-college-campuses-adding.html",
+      "title": "AI is changing life on college campuses, adding to concerns about student mental health",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/bknjpt111xe",
+      "title": "ההימור של דרעי: למה ש\"ס בחרה בנתניהו על פני השררה אצל איזנקוט",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/yokra14991423",
+      "title": "אחרי שנות הנתק עם נתניהו: מפת ההזדמנויות עם מדינות ערב - והמחיר",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://toi.li/lKYP0K",
+      "title": "The voice of Jewish Canada, bringing stories that matter - Sponsored Content",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article/000001a2-7e17-d3e4-adb3-ffdf13040000",
+      "title": "שרון דרוקר חתם בהפועל תל אביב, וצפוי להיות עוזרו של סרג'יו סקאריולו",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dd7-d2a0-a7f3-7ff731070000",
+      "title": "המחוזי גזר 29 שנות מאסר על גבר שרצח את בת זוגו בעת שילדיהם שהו בבית",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/h1hago1zqg",
+      "title": "קולומביה הפסידה: האנטישמיות שינתה את מפת תקציבי המחקר הרפואי",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-scale-ecological-testbeds-pave-deploying.html",
+      "title": "Pilot-scale ecological testbeds could pave way to deploying engineered microbes in the real world",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/yokra14992131",
+      "title": "חקיקות גוש השינוי: רפורמה משפטית שקטה",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7ddb-d3e4-adb3-fddb8e7c0000",
+      "title": "דו\"ח: מספר פעולות הירי בכלבים משוטטים ובחיות בר בידי פקחים עלה בחדות בשנה שעברה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article-magazine/.premium/000001a2-78e2-d61b-a7ef-fafbf99e0000",
+      "title": "אירופה נעה ימינה, ומלוני שבה לחבק את לה פן ואת הימין הקיצוני",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.timesofisrael.com/eisenkots-office-set-to-reassess-netanyahu-familys-security-arrangements-report/",
+      "title": "Eisenkot’s office set to reassess Netanyahu family’s security arrangements – report",
+      "source": "Times of Israel",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/s1vd6aywxx",
+      "title": "מסירים איומים והמניה של ישראל עולה שוב",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+      "title": "OpenAI Foundation emerges as a major funder of biomedical research",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7d82-d3e4-adb3-fdcb40210000",
+      "title": "תוכנית מדינית, ייצוב המל\"ל, ויחסים תקינים עם ליברמן: אלה אתגרי איזנקוט",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/viber-nepal-sudden-user-surge-scaling/",
+      "title": "תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/hkqplpjw7x",
+      "title": "המשטרה מתגאה ב\"סיכול\" הברחה: חבילת סמים קשורה לבלונים אותרה בשכונה באילת | תיעוד",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/cinema/2026-12-16/ty-article-magazine/.premium/000001a2-6e63-dfa0-a5f2-fee381950000",
+      "title": "חברו אסיל נורה למוות באוקטובר 2000. כעת רועי כהן מדבר איתו בסרט",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/byyw0tkbxx",
+      "title": "ילדה הוכרזה כבת-אימוץ בניגוד לעמדת הוריה",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/hjvsat1bqg",
+      "title": "לא רק מ\"ר, חניה ומרפסות: מה עוד חשוב בתמ\"א?",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/syzchpjb7l",
+      "title": "רוצים להמשיך לתמוך כלכלית בנכדים? כך תסדירו זאת",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/america/2026-12-16/ty-article-magazine/.premium/000001a2-7ddd-d04e-adbf-7ddff32a0000",
+      "title": "סוכן הגירה אמריקאי הואשם ברצח המפגין אלכס פרטי במיניאפוליס. מקום הימצאו אינו ידוע",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/art/2026-12-16/ty-article-magazine/.premium/000001a2-7402-da4a-a7a7-fd0ae4390000",
+      "title": "באבו דאבי חוגגים גוגנהיים חדש במיליארד דולר, בשעה שהמוזיאון בניו יורק במשבר",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/h1nmhicl7g",
+      "title": "\"כל מה שמעניין אותך זה פורנו\": המחלקה היהודית בשב\"כ נתבעת בגין אמירות מיניות",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/art/artreview/2026-12-16/ty-article-magazine/.premium/000001a2-7872-d417-a5fe-fcfb146a0000",
+      "title": "האובססיה לפטריות הפכה לתערוכה פרועה ומופרעת",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567703#utm_source=RSS",
+      "title": "הדולר מזנק לשיא של 15 חודשים מול השקל. אלו הסיבות",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/hyxx5p1w7x",
+      "title": "אירוע אבטחה: נחשפו שמות ומיילים של לקוחות סופר-פארם",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/bjyxrn1zxl",
+      "title": "מהנפקה במיליארדים לקריסה: סיפורו העגום של יהלום התעשייה הקיבוצית",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/r1nox6k11qg",
+      "title": "29 שנות מאסר לגבר שרצח את אשתו, אחרי שנים של התעללות: \"הילדים מצאו אותה מדממת\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sywe00ik11mg",
+      "title": "טראמפ: בלי שער הניצחון שלי - וושינגטון חשופה למתקפה קטלנית, זה מצב חירום צבאי",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/meta-whatsapp-ai-agents-injunction-israel-instinct/",
+      "title": "מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "AI has completely turned mathematics on its head",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/2026-12-16/ty-article-magazine/.free/000001a2-6ea1-d6e4-a3e3-6ebbe1c80000",
+      "title": "أكبر مدينة خيام في العالم تقع على بُعد ساعة سفر من تل أبيب",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/hyb9oik11xl",
+      "title": "השגרירה היא רק ההתחלה: \"ירח הדבש\" של ישראל ומרוקו - והאינטרסים שמאחוריו",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/whatsapp-is-about-to-launch-screen-calling/",
+      "title": "בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/technews/article/sk0rytjz7l",
+      "title": "ישראל נגד מטא: צו מניעה להגנה על סוכני ה-AI בוואטסאפ",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dc6-de8a-abe2-7dd6051c0000",
+      "title": "המשטרה הקימה צוות לחקירת התקיפות נגד ערבים בהפגנה בירושלים, ארבעה נעצרו",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/health/opensource/2026-12-16/ty-article-magazine/.premium/000001a2-5a63-d619-adb3-7f7b804a0000",
+      "title": "חוקרים: אכזריות כלפי הבינה המלאכותית עלולה לשחוק עכבות מוסריות",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/hkq5mhjwxl",
+      "title": "הצאצא הפלסטיני שרכש את \"שמלת הנקמה\" של הנסיכה דיאנה במיליונים",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/bjien3kbme",
+      "title": "גולן זימן את המפכ\"ל לדיון דחוף, איזנקוט גינה את הפורעים בירושלים: \"גזענות. קו אדום\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-16/ty-article-magazine/.premium/000001a2-786e-d3e4-adb3-fdef009d0000",
+      "title": "נתניה סוגרת עליה, אבל חורשת הסרג'נטים זו עדיין פנינת טבע",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/sji7bnybqe",
+      "title": "מכתב ארגוני המילואים לרמטכ\"ל, והעקיצה על \"הדגלים האדומים\"",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/nba/2026-12-16/ty-article/000001a2-7da1-df23-afba-7ffd46590000",
+      "title": "דמיאן לילארד הכחיש את הדיווח: \"אין לי קריש דם\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/nba/2026-12-16/ty-article/000001a2-7d5b-df23-afba-7fffb7760000",
+      "title": "דני אבדיה קלע 25 נקודות, פורטלנד נכנעה לדנבר וספרה הפסד רביעי ברציפות",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/israel-innovation-authority-report-tech-founders-relocation-abroad/",
+      "title": "רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו לא הנתון הכי מדאיג",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/news/article/yokra14992046",
+      "title": "בין התייעלות, לפגיעה בשירותים: המחלוקת על סגירת המשרד לשוויון חברתי",
+      "source": "Ynet — חדשות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-16/ty-article-review/.highlight/000001a2-7c6a-d69b-ada3-fdfa31410000",
+      "title": "במקום חשבון נפש, הדוקו על ג'סטין טימברלייק הוא ניסיון שיקום כושל",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/h1e4foybmg",
+      "title": "מועדון ג'אז ושוק אוכל: התוכנית למחנה המיתולוגי של סיירת מטכ\"ל",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/skcymqblml",
+      "title": "להחזיר את העובר כבר ביום השלישי? השאלות הקריטיות בטיפולי פוריות",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/bkmsb91wml",
+      "title": "ירידת מחירי הדירות נבלמה: האם יש התעוררות בשוק היד שנייה?",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/yokra14991391",
+      "title": "הנחות של יותר מ-50%: מחירי מוצרי החשמל בחנויות העודפים צונחים",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/blogs/photoblog/2026-12-16/ty-article-magazine/000001a2-5dcd-dae2-a9af-7def66460000",
+      "title": "להתראות נעורים, שלום אהבה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/rk11xtta6ze",
+      "title": "השומן שמחמם אותנו בקור - והקשר המפתיע שלו לדיכאון ולחרדה",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/s1qodcjbmg",
+      "title": "מנכ\"ל אנבידיה הודה בקיום יחסים אינטימיים עם אזרחיות זרות נוספות",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/article/uc28czi7f",
+      "title": "סוף האינסטינקט? דברו עם הסוכן שלי",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://sparkyniner.github.io/undertone/",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/nba/2026-12-16/ty-article/000001a2-7d11-d04e-adbf-7d1bb8050000",
+      "title": "סן אנטוניו ניצחה את קליבלנד 113:117 בעזרת 19 נקודות של ויקטור וומבניאמה ברבע האחרון",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-succession-birth-gender-children-business.html",
+      "title": "Succession begins at birth: How the gender of children shapes business decisions in Ethiopian businesses",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/local/2026-12-16/ty-article/000001a2-7d10-df23-afba-7ffc03c00000",
+      "title": "שני בני אדם נספו בשרפה בשרון; 11 בני אדם נפגעו בשרפה בקריית מוצקין",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+      "title": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567600#utm_source=RSS",
+      "title": "15 אגורות לקילומטר: באוצר בוחנים מס חדש",
+      "source": "גלובס",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/security/2026-12-16/ty-article/.premium/000001a2-02ae-d381-ade7-6bef88260000",
+      "title": "הקמפיין הקטארי של מקורבי נתניהו היה נרחב משפורסם, וקידם נורמליזציה עם ישראל",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-16/ty-article/.premium/000001a2-7abc-d2a0-a7f3-7bbc4fce0000",
+      "title": "האם לפיד סבור שלראות בישראל מדינת אפרטהייד זו טעות אופטית?",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/magazine/2026-12-16/ty-article-magazine/.premium/000001a2-30b8-d839-a9bf-36b8a64c0000",
+      "title": "במפגשים עם שוטרים הם חשודים מיידיים. אז הנערים מדרום תל אביב החלו לתעד",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politi/2026-12-16/ty-article/.premium/000001a2-7b57-de8a-abe2-7b57a0830000",
+      "title": "אם ש\"ס תצטרף לממשלה, בליכוד יבינו שתם עידן נתניהו",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-78ad-d04e-adbf-79bfac620000",
+      "title": "ארגון \"אמנה\" נכנס בפעם הראשונה למזרח ירושלים, ומקדם הקמת שכונה יהודית בשייח ג'ראח",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7aa7-df23-afba-7affeb220000",
+      "title": "המועמד המוביל להחלפת נציב שב\"ס: בכיר בארגון ששירת תחת יאיר גולן בנח\"ל",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/other/2026-12-16/ty-article-magazine/.premium/000001a2-7b62-d2a0-a7f3-7be6fd2e0000",
+      "title": "הם חלמו על אליפויות ומצאו את עצמם בסיוט. זה הכישלון הגדול בפורמולה 1",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/television/guide/2026-12-16/ty-article/.premium/000001a2-7970-d69b-ada3-f9f253480000",
+      "title": "\"אהבה בטיפול\" היא קומדיה שוודית שמזכירה את \"חשיפה לצפון\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/family/2026-12-16/ty-article-magazine/.premium/000001a2-78ec-de8a-abe2-78fc1b1d0000",
+      "title": "האם עמדה פוליטית מצדיקה ניתוק קשר מבן משפחה?",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/literature/2026-12-16/ty-article-magazine/.premium/000001a2-46fc-d8a1-afb6-47fcf56e0000",
+      "title": "גד קינר קיסינגר: \"המוות הקטן, הארוס, מופיע לפני המוות הגדול, הסופי, והם שלובים זה בזה\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-immigration-winners-losers-labor-effects.html",
+      "title": "Immigration creates winners and losers in the labor market, and its effects depend on public policy",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7b3b-d3e4-adb3-fffb98170000",
+      "title": "למה גלי בהרב־מיארה צריכה להתפטר",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-79ac-d04e-adbf-79bf1b550000",
+      "title": "מה לעשות, אכן יש ח\"כים שתומכים בטרור",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7a6e-df23-afba-7afed4820000",
+      "title": "בלא מתן אחריות ממשית לרשות הפלסטינית בעזה, חמאס יחזור לשלוט",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7aa5-de8a-abe2-7ab5f70e0000",
+      "title": "בין הבהירות האכזרית של הימין למתינות המזויפת של המרכז",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-shoppers-ai-gift-ideas-decision.html",
+      "title": "Shoppers turn to AI for gift ideas, but keep the final decision personal",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html",
+      "title": "PFAS-free textile coating proved at industrial scale",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html",
+      "title": "Machine-learning models peek behind the veil into the microphysics of clouds",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html",
+      "title": "Seagrass meadows rebound when given a break from turtle grazing",
+      "source": "Phys.org",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+      "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "title": "Way faster lossless compression with LLMs",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/000001a2-7c23-d2a0-a7f3-7fa72f620000",
+      "title": "לברוב: ארה\"ב ורוסיה מצאו מכנה משותף; טראמפ: מאמין שפוטין רוצה להגיע להסכם עם אוקראינה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "World’s oldest saltwater crocodile fossil found in Taiwan",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11526-z",
+      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04137-1",
+      "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-03982-4",
+      "title": "The UN loses a science-focused leader at a time of peril",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04044-5",
+      "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "title": "How the oil crisis is reshaping the electric-vehicle transition",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04035-6",
+      "title": "The UN is in turmoil — here’s how that could harm science",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04052-5",
+      "title": "The moon’s errant thief",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/dailynews/2026-12-16/ty-article-live/000001a2-7bbc-d2a0-a7f3-7bbc99b80000",
+      "title": "חדשות היום, 16 בדצמבר",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+      "title": "The FDA has approved the first multicancer detection blood test",
+      "source": "Science News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/caricatures/2026-12-16/ty-article-opinion/000001a2-7b11-d2a0-a7f3-7bb5e6650000",
+      "title": "קריקטורה יומית | 16 בדצמבר 2026",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-16/ty-article-opinion/000001a2-7afa-d04e-adbf-7bfbb7680000",
+      "title": "לבלום את ההתנחלויות",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title": "AI was cheap until we couldn't work without it",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-15/ty-article/000001a2-7b8e-df23-afba-7bfeac090000",
+      "title": "אוריין גורן ערך בכורה במדי ברצלונה בניצחון 0:3 על סראגוסה בגביע",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "title": "Gemini’s computer use is now free on Mac",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/basketball/2026-12-15/ty-article/000001a2-7b96-df23-afba-7bfe606e0000",
+      "title": "הפועל תל אביב הפסידה לפנרבחצ'ה וירדה למאזן שלילי ביורוליג",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/.premium/000001a2-7b69-d61b-a7ef-fb7b99700000",
+      "title": "פלורידה: מנהלי פעוטון חשודים בגרימת מות תינוקת ע\"י דביבון המחמד שלהם",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-7b53-df23-afba-7bff17880000",
+      "title": "פעילי ימין חסמו כבישים בירושלים ותקפו עוברי אורח ערבים, שלושה נעצרו",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-7b43-d3e4-adb3-ffcb4b260000",
+      "title": "מקורות: היוזמה האמריקאית ללבנון כוללת שילוב חברות אבטחה פרטיות; בביירות מתנגדים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/bklkbrekqg",
+      "title": "בכוננות ספיגה: לשחקנים בענף הנדל\"ן נפל האסימון",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/000001a2-7b31-df23-afba-7bfd6b040000",
+      "title": "הרב יצחק יוסף: \"אין להיכנס לממשלה שנשענת על רפורמים ותומכי טרור\"",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-15/ty-article/.premium/000001a2-7b32-d61b-a7ef-fb7ba4600000",
+      "title": "ראש ממשלת עיראק הורה על פירוק שלוש חטיבות של מיליציה שיעית",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "title": "AI agents are running into a busywork problem",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/cinema/2026-12-15/ty-article/000001a2-7b35-df23-afba-7bfd88cc0000",
+      "title": "הסרט \"נז\"א\" ברשימה המקוצרת של המועמדים לאוסקר בקטגוריית הדוקו",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/sport/basketball/2026-12-15/ty-article/000001a2-7b1f-d2a0-a7f3-7bbf77790000",
+      "title": "מכבי תל אביב הפסידה לז'לגיריס וספרה הפסד שלישי ברצף ביורוליג",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "title": "OpenPilot 1.0",
+      "source": "Hacker News Front Page",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article-magazine/.premium/000001a2-7a99-d3bd-a1fb-fe9daa540000",
+      "title": "בלי דלק וחשמל, ייצור המזון בקובה צנח לקצב של ימי מלחמה, והאזרחים רעבים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/the-correct-way-to-add-fractions-incorrectly-according-to-math/",
+      "title": "The correct way to add fractions incorrectly (according to math)",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "source": "Ars Technica AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "title": "Muse AI now has a Windows app",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.premium/000001a2-7abc-d2a0-a7f3-7bbca1e70000",
+      "title": "יש לכבד את צווי המעצר של האג נגד נתניהו וגלנט. ישראל תצא נשכרת מכך",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/rjqnqwjb7l",
+      "title": "מחלוצי שוק ההון: מייסד IBI עמנואל (קוקי) קוק הלך לעולמו בגיל 92",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7a45-d04e-adbf-7b5fcae00000",
+      "title": "הקואליציה נערכת להקמת הוועדה לבחירת שופטים; על הפרק: ארבעה מינויים לעליון",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "source": "Ars Technica AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google AI Blog",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.premium/000001a2-7ad0-d2a0-a7f3-7bf428780000",
+      "title": "איזנקוט, אל תתרחק מהזהות המזרחית",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/letters/2026-12-15/ty-article-opinion/.premium/000001a2-798c-d04e-adbf-799f34a20000",
+      "title": "המשוואה של איזנקוט: אי אפשר להחליף את נתניהו בלי להפר הבטחות",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.premium/000001a2-7a3f-d2a0-a7f3-7bbf00d40000",
+      "title": "איש ימין יהודי־הגמוני כמו בנט לא היה מסוגל לשאת את הרטוריקה של איזנקוט",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/opinions/orly/2026-12-15/ty-article-opinion/.premium/000001a2-7a9f-d2a0-a7f3-7bbfd5640000",
+      "title": "335 ימי מילואים היו לדני רוזנברג. הוא פיתח אפליקציה שתעזור לו ולאחרים לשוב לשגרה",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "Cleaning up ships’ pollution caused even more warming than we thought",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google AI Blog",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/rjh9vgy117e",
+      "title": "אחרי שהנגיד הזהיר מהעלאה דרמטית של המע\"מ - הדולר נושק ל-3.40 שקלים",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/law/2026-12-15/ty-article/.premium/000001a2-7a26-df23-afba-7afe656f0000",
+      "title": "ארבע שנים לאחר שנעצר, ביהמ\"ש שחרר לחלופת מעצר נאשם ברצח זוגתו לשעבר בשל התארכות המשפט",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/",
+      "title": "The U.S. just approved Galleri, the first blood test of its kind to screen for multiple cancers",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/irregular-founder-ceo-dan-lahav-interview/",
+      "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/news/world/europe/2026-12-15/ty-article/.premium/000001a2-7a7a-d739-a1af-fb7b05b30000",
+      "title": "מפגינות בצרפת מעידות על שיבושים במחזור החודשי אחרי חשיפה לגז מדמיע",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.haaretz.co.il/gallery/media/2026-12-15/ty-article/.premium/000001a2-7a73-d739-a1af-fb7bc3490000",
+      "title": "בדיקה: 4 נשים בלבד רואיינו ב\"פגוש את העיתונות\" לעומת 54 גברים",
+      "source": "הארץ",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "title": "Great Egret at NASA Kennedy",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/hjcgcwaxxe",
+      "title": "למרות מדד שלילי - האינפלציה עלתה ל-1.4%; מחירי הדירות חזרו לעלות",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "source": "The Verge AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/tech-jobs-israel-15-12-26/",
+      "title": "מחפשים? הנה 7 משרות טכנולוגיות שלא כדאי לפספס",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "Invisibility fields could make objects disappear without a cloak",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "title": "How I created a winter feast using the foraging techniques of ancient humans",
+      "source": "New Scientist",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/sjrz111jzme",
+      "title": "האם הכניסה סעיף מיוחד לצוואה. ביהמ\"ש ביטל אותו",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/b16smk1z7x",
+      "title": "בת 10 לשופטת: \"שהוריי יחליטו איפה אגור. אני רק ילדה\"",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/h13ryj111xe",
+      "title": "הקרב על מס הרכישה למשקיעים: \"טעות חמורה לא להוריד אותו\"",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "title": "How scientists really use AI, according to new data",
+      "source": "Google AI Blog",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/dune-part-three-movie-review/",
+      "title": "בלי ספויילרים: האם שווה לכם לראות את \"חולית: חלק שלישי\"?",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencenews.org/article/physics-populist-ideas-social-media",
+      "title": "Physics isn’t immune to populist ideas",
+      "source": "Science News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "title": "3 things we learned from 60 million AI interactions",
+      "source": "Google AI Blog",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/",
+      "title": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/irregular-raises-200m-and-becomes-a-unicorn/",
+      "title": "200 מיליון דולר לסטארטאפ הישראלי ששומר שקלוד, ג'מיני ו-GPT לא יעשו שטויות",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/s11im60eml",
+      "title": "כוס קטנה בפח: מכרו במאות אלפי שקלים \"שמן זית איכותי\" שהתברר כשמן סויה",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/rk0135alxg",
+      "title": "עובדים ייהנו מחצי מיליון דולר כל אחד: גיוס ענק לסטארטאפ הישראלי",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "source": "NASA",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/technews/article/skyma1heql",
+      "title": "כשהבינה המלאכותית תפסיק לדבר בשפה שלנו, מי יוכל לעצור אותה?",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+      "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+      "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+      "title": "Scientists give robots glowing skin that lights up with every move",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
+      "title": "A simple five-minute ultrasound could reveal hidden heart disease",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/microsoft-open-hack-challenge-lost-in-tel-aviv-2026/",
+      "title": "אתגר Open Hack מטורף שולח את הסוכנים שלכם לפתור תעלומה בתל אביב",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/apple-releases-ios-27-3-but-delays-2-major-features/",
+      "title": "אפל דוחה את הפיצ'רים החדשים שלה, ולא נתפלא אם היא תבטל אותם",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/reviews/article/rknodqaxmg",
+      "title": "הגיע הזמן להיפרד מהמטליות המסתובבות: Saros 20 Flow במבחן",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+      "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "title": "Earth’s ancient magnetic field was nearly as strong as today’s",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/rkshtkax7l",
+      "title": "הסניפים הסודיים של מקדונלד'ס והמנות החדשות שגורמות לסערה",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/interactive/wallstreet/article/v10v1zl94",
+      "title": "איך הפכו תרופות ההרזיה למנוע הצמיחה החדש של שוק ההון?",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/h1xnuqrgmx",
+      "title": "קיבלתם מכתב פיטורים ולחץ הדם זינק? אולי זו תאונת עבודה",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/interactive/wallstreet/article/17fmxm363",
+      "title": "הבורסה בתל אביב או בוול סטריט: מהם ההבדלים ביניהן - המדריך המלא למשקיע המתחיל",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/interactive/wallstreet/article/hkekckaxmg",
+      "title": "הלחץ על אנבידיה מחריף: כתב אישום חדש בפרשת הברחת השבבים, דוח רבעוני מעוכב ומחיקה של כטריליון דולר בשוק הזיכרונות",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/economy/article/hjzg00y0xmg",
+      "title": "זוכי מחיר מטרה בקדימה-צורן תובעים מהמדינה 150 מיליון שקל, בטענה לשומה שגויה",
+      "source": "Ynet — כלכלה",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/yokra14984521",
+      "title": "\"שמחה שחזרתי לחיים, אחרת לא היו יודעים שקוראים לבתי ליבי\"",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/technews/article/byqfaorxqg",
+      "title": "בשם ה-AI: מטא תכננה להשמיד מיליוני ספרים",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/mozzarella-podcast-tailor-brands/",
+      "title": "אם לא תשאל את עצמך כל יום למה צריך אותך, מישהו אחר יעשה את זה במקומך",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/bjv7hdaxxe",
+      "title": "\"למרות הסרטן, החיים שלי לא השתנו באופן משמעותי\"",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/google-announces-gemini-agent-once-again/",
+      "title": "גוגל הופכת את Gemini לסוכן AI שיתחרה ב-Muse, Dots ו-Duet עם יתרון שיש רק לה",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/b10cpm2eqg",
+      "title": "\"הטיפול הראשון שבאמת עובד\": תקווה חדשה לחלק מחולי ה-ALS",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/technews/article/bk1teucgxe",
+      "title": "הקאמבק הכי מכוער (והכי יפה) של השנה: אינטרנט אקספלורר חוזר",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/hyohc6oxqg",
+      "title": "מחקר חדש גילה רמז לסוד של בני ה-100 - במעי",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin",
+      "title": "Naked mole rats can breathe through their skin",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.geektime.co.il/microsoft-ugly-sweater-give-away-2026/",
+      "title": "השגנו לכם את הסוודר המכוער של מיקרוסופט. עכשיו רק תענו לנו על שאלה אחת",
+      "source": "Geektime",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death",
+      "title": "Nature retracts Chinese gene-editing paper linked to girl’s death",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/rjhirehemx",
+      "title": "\"מחמשים\" את מערכת החיסון: הטיפולים החדשים נגד הסרטן שחוזר",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/sykwr1ng7x",
+      "title": "סימן האזהרה שמסתתר מאחורי בעיית פוריות אצל גברים",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/yokra14989842",
+      "title": "לא רק פועלי בניין ומטפלים: הודו רוצה לשלוח לישראל גם רופאים",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/health/article/rj3t5csg7x",
+      "title": "סוף לסבל של שנים: הצנתור הקצר ששינה לריאד את החיים",
+      "source": "Ynet — בריאות",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
+      "title": "In China, a neuroscientist is on a quest to spot dyslexia early",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
+      "title": "Evidence that we age in ‘bursts’ may be a statistical illusion",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
+      "title": "Neural mechanism for hot flashes pinned down in mouse study",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "title": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+      "source": "Science (AAAS)",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
+      "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
+      "source": "ScienceDaily",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04089-6",
+      "title": "Pay reviewers for quality, not just speed",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "title": "AI data centres must account for seasonal water stress",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11525-0",
+      "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-026-11514-3",
+      "title": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "title": "How I’m using AI to help biologists reinvent discovery",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "title": "CRISPR was meant to transform medicine. What’s holding it back?",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-03979-z",
+      "title": "Is biology AI’s biggest challenge?",
+      "source": "Nature",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "source": "TechCrunch AI",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
+      "title": "Anthropic’s game-changing math results verified by independent mathematician",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/can-we-slow-down-womens-biological-clock/",
+      "title": "Can we slow down women’s biological clock?",
+      "source": "Scientific American",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://theconversation.com/as-xi-and-trump-prepare-to-meet-again-chinas-exports-to-the-world-are-up-30-heres-why-298724",
+      "title": "As Xi and Trump prepare to meet again, China’s exports to the world are up 30%. Here’s why",
+      "source": "The Conversation",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "title": "We might be easier to clone than we think",
+      "source": "MIT Technology Review",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "Meet Skydive",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title": "Is insurance the answer?",
+      "source": "OpenAI News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.sciencenews.org/article/exercise-activity-health-life-benefits",
+      "title": "Exercise is a potent medicine",
+      "source": "Science News",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
+      "times_proposed": 1
+    },
+    {
+      "url": "https://www.ynet.co.il/digital/technews/article/bk11o9spxmx",
+      "title": "גוגל עולה שלב במלחמת סוכני ה-AI עם שדרוג ענק לג'מיני",
+      "source": "Ynet — מחשבים",
+      "first_proposed": "2026-12-17T12:28:20+00:00",
+      "last_proposed": "2026-12-17T12:28:20+00:00",
       "times_proposed": 1
     }
   ]
